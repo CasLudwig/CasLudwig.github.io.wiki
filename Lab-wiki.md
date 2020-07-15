@@ -3,7 +3,7 @@ In my lab, we study human vision, action selection and execution, and decision-m
 # Lab members
 
 - Will Chapman, PhD student (decision mechanisms underlying reach-to-grasp movements)
-- [Ilaria Constantini](https://research-information.bris.ac.uk/en/persons/ilaria-costantini), PhD student (learning and decision making, and their relation to mental health)
+- Ilaria Constantini, PhD student (learning and decision making, and their relation to mental health)
 - Michele Garibbo, PhD rotation student (decision mechanisms underlying reach-to-grasp movements)
 - Veronika Hadjipayani, PhD student (overt attentional biases in multiple-object tracking) 
 - Qing Han, PhD student (strategy selection in multi-cue decision problems)
