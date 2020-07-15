@@ -18,4 +18,4 @@ In my lab, we study human vision, action selection and execution, and decision-m
 # Code and other resources
 
 - Competitive accumulator "toolbox" (Matlab code; last updated many years ago)
-- Saccade curvature "toolbox" (Matlab code accompanying Ludwig & Gilchrist, 2003, Measuring saccade curvature: A curve-fitting approach, *Behaviour Research Methods, Instruments, & Computers*.
+- Saccade curvature "toolbox" (Matlab code accompanying Ludwig & Gilchrist, 2003, Measuring saccade curvature: A curve-fitting approach, *Behaviour Research Methods, Instruments, & Computers*).
