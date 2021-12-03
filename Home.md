@@ -3,6 +3,6 @@ In my lab, we study human vision, action selection and execution, and decision-m
 # Eye tracking and psychophysics lab handbook
 
 - [Setting up Linux subject PC](https://github.com/CasLudwig/CasLudwig.github.io/wiki/Setting-up-Linux-subject-PC) 
-- PC configuration
+- [Running a PTB experiment](https://github.com/CasLudwig/CasLudwig.github.io/wiki/Running-a-PTB-experiment)
 - Operating the eyetracker
 - Analysing data
