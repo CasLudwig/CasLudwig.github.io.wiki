@@ -39,7 +39,7 @@ These notes are largely for my (our) own reference, but they may be useful to ot
     - With these last two steps in Matlab, make sure you read the output carefully!
 
 - Eyelink libraries
-    - Instructions for installing the relevant Eyelink libraries can be found here: https://www.sr-support.com/forum/downloads/eyelink-display-software/46-eyelink-developers-kit-for-linux-linux-display-software?16-Linux-Display-Software-Package=
+    - Instructions for installing the relevant Eyelink libraries can be found [here](https://www.sr-support.com/forum/downloads/eyelink-display-software/46-eyelink-developers-kit-for-linux-linux-display-software?16-Linux-Display-Software-Package=).
     - Test with one of the demos (e.g. /usr/share/EyeLink/SampleExperiments/sdl/gcwindow/; sudo ./gcwindow).
 
 - PsychoPy
@@ -48,8 +48,8 @@ These notes are largely for my (our) own reference, but they may be useful to ot
     - Next:
         sudo apt-get install psychopy python-wxgtk3.0 python-yaml python-psutil
         sudo apt-get install python-tables python-yaml python-pyo python-pygame python-pandas (the last one was critical in the end!)
-    - Download AVbin: http://avbin.github.io/AVbin/Download.html and navigate to the folder where you have it stored. Call: sudo sh ./install-avbin-linux-x86-64-v10 (you may need to adjust the version number in the future).
-    - Now PsychoPy is running at least, but I still couldn't get the most basic demo ('Hello World') to work. It was missing a module 'json_tricks'. I downloaded this from: https://pypi.python.org/pypi/json_tricks. Unzip the file and extract to a preferred directory (I've created a folder for 'External Modules' in /home/el/Documents/PsychoPy/). Next, open up PsychoPy and go to File-Preferences. Add the path '/home/el/Documents/PsychoPy/ExternModules/json_tricks-3.11.2/' to the 'paths' field in the 'General' tab.
+    - Download [AVbin](http://avbin.github.io/AVbin/Download.html) and navigate to the folder where you have it stored. Call: sudo sh ./install-avbin-linux-x86-64-v10 (you may need to adjust the version number in the future).
+    - Now PsychoPy is running at least, but I still couldn't get the most basic demo ('Hello World') to work. It was missing a module 'json_tricks'. I downloaded this from [https://pypi.python.org/pypi/json_tricks](https://pypi.python.org/pypi/json_tricks). Unzip the file and extract to a preferred directory (I've created a folder for 'External Modules' in /home/el/Documents/PsychoPy/). Next, open up PsychoPy and go to File-Preferences. Add the path '/home/el/Documents/PsychoPy/ExternModules/json_tricks-3.11.2/' to the 'paths' field in the 'General' tab.
     - Note that the demo only runs properly when starting PsychoPy as sudo.
     - Further packages were needed for a more complex/complete experiment that included eye tracking.
         ioHub dependencies: sudo python -m pip install: psutil, msgpack, greenlet, gevent, numexpr, pytables, pyYAML, python-xlib.
