@@ -4,5 +4,5 @@ In my lab, we study human vision, action selection and execution, and decision-m
 
 - [Setting up Linux subject PC](https://github.com/CasLudwig/CasLudwig.github.io/wiki/Setting-up-Linux-subject-PC) 
 - [Running a PTB experiment](https://github.com/CasLudwig/CasLudwig.github.io/wiki/Running-a-PTB-experiment)
-- Operating the eyetracker
+- [Operating the eyetracker](https://github.com/CasLudwig/CasLudwig.github.io/wiki/Operating-the-eye-tracker)
 - Analysing data
