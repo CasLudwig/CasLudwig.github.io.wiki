@@ -1,14 +1,5 @@
 We predominantly use Psychtoolbox (version 3.0.13) to run psychophysics and/or eye tracking experiments. As per PTB recommendation, the lab PC runs Linux (Linux Mint 18 Sarah). Notes for setting up this system and getting it to work with PTB, ViewPixx, Eyelink and PsychoPy are documented [here](https://github.com/CasLudwig/CasLudwig.github.io/wiki/Setting-up-Linux-subject-PC).
 
- 
-## System specifications
-- Intel Core 2Quad CPU Q9500 @ 2.83 GHz x 4. 
-- 4 Gb RAM.
-- NVIDIA GeForce GT430 1 Gb graphics card.
-- Matlab R2017b
-- ViewPixx /3D lite display.
-
-## Starting a PTB experiment
 - The Eyelink operator PC and the subject PC are stacked on top of each other. The top box is the subject PC; the bottom one is the operator PC.
 - On the subject PC, log on as 'eyelink'. You will have been given the password.
 - Start Matlab. 
